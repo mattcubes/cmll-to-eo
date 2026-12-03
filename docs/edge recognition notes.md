@@ -9,93 +9,133 @@ When finishing second block, always find and track the position of UL and UR.
 
 Symbols show that the edges move the exact same for multiple CMLL algs.
 
-.
 
 **pure algs**
+---
 8/42 CMLL (14.3%)
 - EO stays the same
 - Recognizing EOLR from these is a cake walk
 
 H rows
+
 U fwd slash
+
 U back slash
+
 L pure
+
 L front comm
+
 L back comm
 
+
 **semi-pure algs**
+---
 - these move edges but only to the left/right
 
 S back slash (edges move counterclockwise)
+
 As fwd slash (edges move clockwise)
 
+
 **cycle algs**
+---
 7/42 CMLL (16.6%)
 - these are 3-cycles and dont flip any edges
 - quite easy to predict how edges will move
 
 L diag
+
 H columns  &
+
 S left bar  &
+
 As right bar
+
 As columns  (
+
 O adj (
+
 O diag (*pure swap)
 
 
 **cycle-flip algs**
+---
 11/42 CMLL (26.2%)
 - the most common type of CMLL
 - 3 edges cycle on top and 2 of them flip
 - non-cycle edge is often UL, except for T left bar, S, As algs
 
 Pi right bar  !
+
 L inverse   !
+
 T columns					
+
 U rows   “
+
 U back row  “
+
 T left bar  “
+
 T right bar  *”
+
 S checker ~		
+
 S fwd slash  ~	
+
 As checker {
+
 As bwd slash {	
 
 
 **flip algs**
+---
 9/42 CMLL (21.4%)
 - these flip 2 edges on the top and dont change D edges
 - other edges on top may also move 
 
 H column (**flips 4 edges)
+
 Pi back slash  >
+
 Pi forward slash  >
+
 Pi left bar (*pure flip+swap)
+
 S columns
+
 S right bar (*edges dont move)		
+
 As left bar (*edges dont move)		
+
 T rows %
+
 L mirror  %
 
-.
 
 **d-flip algs** 
+---
 7/42 CMLL (16.6%)
 - these flip 2 edges and can change DF
 - ugliest to predict
 
 H row  #
+
 Pi columns  *#
+
 Pi checker
+
 U front row 
+
 U checker  ^
+
 T back row  *^
+
 T front row (**changes DB)
 
-.
-
 ## Probability of each EO after CMLL
-
+---
 **3/1**: 25%
 - avg moves ~5?
 **1/1**: 25%
@@ -133,6 +173,7 @@ best to worst eo in my opinion based on execution/move count:
 2o/2
 4/2
 
+
 ## D edge recognition for all non d-flip algs
 - With commutators it is easy to recognize the EO immediately
 - Useful for all non-commutator, non D-algs: so 27/42 CMLL (64.3%)
@@ -147,7 +188,7 @@ If you see any **even number** of bad edges on top (0, 2, or 4), then ~DB will b
 - DF solved means DB solved (both solved), therefore it is 2a/0, 2o/0, 0/0, or 4/0  (25%)
 - DF flipped means DB flipped (both flipped), therefore it is 2a/2, 2o/2, 0/2, or 4/2  (25%)
  
-.
+
 
 ### For all of the below recognition:
 

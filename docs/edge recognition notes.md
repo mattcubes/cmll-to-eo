@@ -11,7 +11,7 @@ Symbols show that the edges move the exact same for multiple CMLL algs.
 
 .
 
-**commutators**
+**pure algs**
 8/42 CMLL (14.3%)
 - EO stays the same
 - Recognizing EOLR from these is a cake walk
@@ -23,13 +23,13 @@ L pure
 L front comm
 L back comm
 
-**semi-commutators**
+**semi-pure algs**
 - these move edges but only to the left/right
 
 S back slash (edges move counterclockwise)
 As fwd slash (edges move clockwise)
 
-**move-only algs**
+**cycle algs**
 7/42 CMLL (16.6%)
 - these are 3-cycles and dont flip any edges
 - quite easy to predict how edges will move
@@ -43,7 +43,7 @@ O adj (
 O diag (*pure swap)
 
 
-**3-cycle flip algs**
+**cycle-flip algs**
 11/42 CMLL (26.2%)
 - the most common type of CMLL
 - 3 edges cycle on top and 2 of them flip
@@ -79,7 +79,7 @@ L mirror  %
 
 .
 
-**D-algs** 
+**d-flip algs** 
 7/42 CMLL (16.6%)
 - these flip 2 edges and can change DF
 - ugliest to predict
@@ -133,7 +133,7 @@ best to worst eo in my opinion based on execution/move count:
 2o/2
 4/2
 
-## D edge recognition for all non D-algs
+## D edge recognition for all non d-flip algs
 - With commutators it is easy to recognize the EO immediately
 - Useful for all non-commutator, non D-algs: so 27/42 CMLL (64.3%)
 
@@ -157,7 +157,7 @@ the letters and arrows designate the order in which to optimally recognize the E
 
 .
 
-## Recognition for move-only cases
+## Recognition for cycle cases
 7/42 CMLL (16.7%)
 - 6 of these cases are 3-cycles
 
@@ -228,7 +228,7 @@ For fast lookahead:
 always orient 2o as UF/UB, do algorithm, then do U to setup as 2a UB/UL
 always orient 2a as UB/UL to setup as 2a UB/UL
 .
-## Recognition for 3-cycle flip cases
+## Recognition for cycle-flip cases
 11/42 CMLL (26.2%)
 
 **NC edge** = the non-cycle top edge that ~isnt~ part of the cycle.
@@ -403,7 +403,7 @@ UB -> UL -> UR *-> UF *->
 2o UF/UB —> 2a UF/UL —> 2a UF/UR —> 0 —>
 2o UL/UR —> 2a UB/UR —> 2a UB/UL —> 4 —>
 .
-## Recognition for D cases
+## Recognition for d-flip cases
 7/42 CMLL (16.6%)
 
 *Method* for DF algs:

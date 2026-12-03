@@ -1,11 +1,13 @@
-Pure
+**Pure**
 
-Semi-pure
+**Semi-pure**
 
-Cycles
+**Cycle**
 
-Cycle-Flips
+**Cycle-Flip**
 
-Flips
+**Flip**
 
-D-flips
+**D-flip**
+
+**NC** - non-cycle edge on U face that isn't part of a cycle.

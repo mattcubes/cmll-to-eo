@@ -1,0 +1,2160 @@
+O ADJACENT SWAP
+M
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+O ADJACENT SWAP
+M'
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+O ADJACENT SWAP
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+O ADJACENT SWAP
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+O ADJACENT SWAP
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+O DIAGONAL SWAP
+M
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+O DIAGONAL SWAP
+M'
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+O DIAGONAL SWAP
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+O DIAGONAL SWAP
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+O DIAGONAL SWAP
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H COLUMNS
+M
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+H COLUMNS
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H COLUMNS
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H COLUMNS
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H COLUMNS
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H COLUMN
+M
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H COLUMN
+M'
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H COLUMN
+M2
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+H COLUMN
+U2 M2 U2
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+H COLUMN
+M2 U2 M2 U2
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+ O  W  O  O  W  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+H ROW
+M
+          O  O  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+H ROW
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+H ROW
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+H ROW
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+H ROW
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI RIGHT BAR
+M
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI RIGHT BAR
+M'
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI RIGHT BAR
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI RIGHT BAR
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI RIGHT BAR
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI BACK SLASH
+M
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI BACK SLASH
+M'
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI BACK SLASH
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI BACK SLASH
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI BACK SLASH
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI X CHECKERBOARD
+M
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI X CHECKERBOARD
+M'
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI X CHECKERBOARD
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI X CHECKERBOARD
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI X CHECKERBOARD
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI FORWARD SLASH
+M
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI FORWARD SLASH
+M'
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI FORWARD SLASH
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI FORWARD SLASH
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI FORWARD SLASH
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI COLUMNS
+M
+          O  O  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI COLUMNS
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI COLUMNS
+M2
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI COLUMNS
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI COLUMNS
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+PI LEFTBAR
+M
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI LEFTBAR
+M'
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI LEFTBAR
+M2
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI LEFTBAR
+U2 M2 U2
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+PI LEFTBAR
+M2 U2 M2 U2
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+U FRONT ROW
+M
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+U FRONT ROW
+M'
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+ O  W  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+U FRONT ROW
+M2
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+U FRONT ROW
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+U FRONT ROW
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+U ROWS
+M
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+U ROWS
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+U ROWS
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+U ROWS
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+U ROWS
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+U X CHECKERBOARD
+M
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+U X CHECKERBOARD
+M'
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+U X CHECKERBOARD
+M2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+U X CHECKERBOARD
+U2 M2 U2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+U X CHECKERBOARD
+M2 U2 M2 U2
+          O  O  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+U BACK ROW
+M
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+U BACK ROW
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+U BACK ROW
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+U BACK ROW
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+U BACK ROW
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T LEFT BAR
+M
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+T LEFT BAR
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T LEFT BAR
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+T LEFT BAR
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+T LEFT BAR
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T RIGHT BAR
+M
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+T RIGHT BAR
+M'
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T RIGHT BAR
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+T RIGHT BAR
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+T RIGHT BAR
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T ROWS
+M
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+T ROWS
+M'
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+T ROWS
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+T ROWS
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+T ROWS
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T FRONT ROW
+M
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T FRONT ROW
+M'
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T FRONT ROW
+M2
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T FRONT ROW
+U2 M2 U2
+          O  O  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T FRONT ROW
+M2 U2 M2 U2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+T BACK ROW
+M
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T BACK ROW
+M'
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+T BACK ROW
+M2
+          O  O  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T BACK ROW
+U2 M2 U2
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+T BACK ROW
+M2 U2 M2 U2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+T COLUMNS
+M
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+T COLUMNS
+M'
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+T COLUMNS
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+T COLUMNS
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+T COLUMNS
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S LEFT BAR
+M
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+S LEFT BAR
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S LEFT BAR
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S LEFT BAR
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S LEFT BAR
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S X CHECKERBOARD
+M
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S X CHECKERBOARD
+M'
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S X CHECKERBOARD
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+S X CHECKERBOARD
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+S X CHECKERBOARD
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S FORWARD SLASH
+M
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S FORWARD SLASH
+M'
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S FORWARD SLASH
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+S FORWARD SLASH
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+S FORWARD SLASH
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S COLUMNS
+M
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+S COLUMNS
+M'
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+S COLUMNS
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+S COLUMNS
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  W  O 
+          O  O  O                   
+          O  W  O                   
+          O  O  O                   
+
+S COLUMNS
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S RIGHT BAR
+M
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+S RIGHT BAR
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S RIGHT BAR
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+S RIGHT BAR
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+S RIGHT BAR
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S BACK SLASH
+M
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+S BACK SLASH
+M'
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+ O  W  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+S BACK SLASH
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S BACK SLASH
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+S BACK SLASH
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS RIGHT BAR
+M
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS RIGHT BAR
+M'
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS RIGHT BAR
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS RIGHT BAR
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS RIGHT BAR
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS COLUMNS
+M
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+AS COLUMNS
+M'
+          O  W  O                   
+          O  W  W                   
+          O  O  O                   
+ O  W  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS COLUMNS
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS COLUMNS
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS COLUMNS
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS BACK SLASH
+M
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS BACK SLASH
+M'
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS BACK SLASH
+M2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+AS BACK SLASH
+U2 M2 U2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS BACK SLASH
+M2 U2 M2 U2
+          O  O  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS X CHECKERBOARD
+M
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS X CHECKERBOARD
+M'
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS X CHECKERBOARD
+M2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+AS X CHECKERBOARD
+U2 M2 U2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS X CHECKERBOARD
+M2 U2 M2 U2
+          O  O  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS FORWARD SLASH
+M
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+ O  W  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+AS FORWARD SLASH
+M'
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+ O  W  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS FORWARD SLASH
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS FORWARD SLASH
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS FORWARD SLASH
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS LEFT BAR
+M
+          O  O  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS LEFT BAR
+M'
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS LEFT BAR
+M2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+AS LEFT BAR
+U2 M2 U2
+          O  W  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+AS LEFT BAR
+M2 U2 M2 U2
+          O  O  O                   
+          O  W  W                   
+          O  W  O                   
+ O  W  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+L MIRROR
+M
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+L MIRROR
+M'
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+L MIRROR
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+L MIRROR
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+L MIRROR
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+L INVERSE
+M
+          O  O  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+L INVERSE
+M'
+          O  W  O                   
+          W  W  W                   
+          O  O  O                   
+ O  O  O  O  W  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+L INVERSE
+M2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+L INVERSE
+U2 M2 U2
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  W  O  O  O  O  O  O  O 
+          O  O  O                   
+          O  W  O                   
+          O  W  O                   
+
+L INVERSE
+M2 U2 M2 U2
+          O  O  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  W  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+L DIAG
+M
+          O  W  O                   
+          W  W  O                   
+          O  W  O                   
+ O  O  O  O  O  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  W  O 
+          O  W  O                   
+          O  W  O                   
+          O  O  O                   
+
+L DIAG
+M'
+          O  W  O                   
+          W  W  O                   
+          O  O  O                   
+ O  O  O  O  W  O  O  W  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+L DIAG
+M2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+L DIAG
+U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+
+L DIAG
+M2 U2 M2 U2
+          O  W  O                   
+          W  W  W                   
+          O  W  O                   
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+ O  O  O  O  O  O  O  O  O  O  O  O 
+          O  W  O                   
+          O  W  O                   
+          O  W  O                   
+

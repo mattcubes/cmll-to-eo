@@ -41,15 +41,11 @@ M' U' M' U2 M' U' M U' M' U' M'
 
 **L diag**
 
-**H columns  &**
-
-**S left bar  &**
+**H columns  &**, **S left bar  &**
 
 **As right bar**
 
-**As columns  (**
-
-**O adj (**
+**As columns  (**, **O adj (**
 
 **O diag (pure swap)**
 

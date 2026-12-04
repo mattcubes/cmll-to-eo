@@ -16,6 +16,8 @@ algorithm types
 
 **D-flip**: CMLL algorithms that flip 2 U-edges and affect DF.
 
+Note: a few CMLL algorithms don't fit exactly into these definitions so they are labeled as special cases.
+
 symbols
 --
 

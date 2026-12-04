@@ -1,13 +1,35 @@
-**Pure**
+# Glossary
+This is a glossary of new terms, symbols, and definitions that are used throughout this project. 
 
-**Semi-pure**
+algorithm types
+--
 
-**Cycle**
+**Pure**: CMLL algorithms where no edges move.
 
-**Cycle-Flip**
+**Semi-pure**: CMLL algorithms that are effectively pure since they only move all U-edges clockwise/counterclockwise.
 
-**Flip**
+**Cycle**: CMLL algorithms that cycle 3 U-edges and don't flip any.
 
-**D-flip**
+**Cycle-flip**: CMLL algorithms that cycle 3 U-edges on top and flip 2 of them.
 
-**NC** - non-cycle edge on U face that isn't part of a cycle.
+**Flip**: CMLL algorithms that flip 2 U-edges on top and don't affect D-edges.
+
+**D-flip**: CMLL algorithms that flip 2 U-edges and affect DF.
+
+symbols
+--
+
+**NC**: non-cycle edge, meaning the U-edge that isn't part of a cycle.
+
+arrows indicate the movement of an edge from one position to another.
+
+for UF -> UR, the edge piece moves from UF on the cube to UR during the CMLL.
+
+- *->: a star in front of the arrow means that the edge moves AND flips during the CMLL.
+
+- <->:the edges at the two positions swap places during the CMLL.
+
+- <-*->: the edges at the two positions swap places and flip during the CMLL.
+
+`#`, `%`, `{` **etc:** These symbols indicate that multiple CMLL algorithms share the same edge movement. 
+- A * in front of the symbol means that is a similar variation of another algorithm (either mirrored L/R or opposite movement).

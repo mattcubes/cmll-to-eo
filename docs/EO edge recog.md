@@ -84,7 +84,7 @@ These flip 2 edges and can change DF. Ugliest to predict.
 
 ## Probability of each EO after CMLL
 
-| EO   | Chance | Avg moves |
+| EO   | Chance | Avg moves to solve |
 |------|--------|-----------|
 | 3/1  | 25%    | ~5?       |
 | 1/1  | 25%    | ~7.5      |
@@ -108,8 +108,8 @@ Best to worst EO in my opinion based on execution/move count:
 
 ## D edge recognition for all non d-flip algs
 
-- With commutators it is easy to recognize the EO immediately
-- Useful for all non-commutator, non D-algs: so 27/42 CMLL (64.3%)
+- With pure cases it is easy to recognize the EO immediately
+- Useful for all non-pure, non D-algs: so 27/42 CMLL (64.3%)
 
 **The amount of bad edges on the cube always adds up to an even number.**
 
@@ -221,12 +221,12 @@ For fast lookahead:
 ## Recognition for flip cases
 
 9/42 CMLL (21.4%)
-
-*Idk if I can do anything better for these.*
+- there isn't any good system for these unfortunately
+- can still recognize DF and DB since they aren't affected
 
 ### H column
 
-UF and UR flip+swap, UB and UL flip+swap
+UF <-*-> UR, UB <-*-> UL
 
 - 1 ↔ 3
 - 2a UF/UR ↔ 2a UB/UL
@@ -236,7 +236,9 @@ UF and UR flip+swap, UB and UL flip+swap
 
 ### Pi left bar
 
-UL and UR flip+swap
+UL <-*-> UR
+
+NC are UF and UB
 
 - 1 UL ↔ 1 UR
 - 3 facing L ↔ 3 facing R
@@ -249,7 +251,7 @@ UL and UR flip+swap
 
 ### Pi back slash and Pi forward slash
 
-UB and UL swap, UF and UR flip+swap
+UB <-> UL, UF <-*-> UR
 
 - 1 UF and 1 UR stay
 - 3 facing B and 3 facing L stay
@@ -262,7 +264,7 @@ UB and UL swap, UF and UR flip+swap
 
 ### S columns
 
-UL and UR swap, UF and UB flip+swap
+UL <-> UR, UF <-*-> UB
 
 - 3 facing F ↔ 3 facing B
 - 1 UF ↔ 1 UB
@@ -275,7 +277,9 @@ UL and UR swap, UF and UB flip+swap
 
 ### S right bar
 
-UF and UL stay, UB and UR flip in place
+UB and UR *flip in place
+
+NC are UF and UL
 
 - 3 facing F ↔ 3 facing L
 - 1 UR ↔ 1 UB
@@ -288,7 +292,9 @@ UF and UL stay, UB and UR flip in place
 
 ### As left bar
 
-UB and UR stay, UF and UL flip in place (opposite of S right bar)
+UF and UL *flip in place (opposite of S right bar)
+
+NC are UB and UR
 
 - 3 facing B ↔ 3 facing R
 - 1 UL ↔ 1 UF

@@ -46,8 +46,8 @@ mis-oriented side,URs/DBf,M U M' U M U M,arrow front,U',bad edge in UF
 Case Name,Case,Algorithm,End State,,Notes
 both misoriented,UB,M2,MC front,same,
 both misoriented,UF,M2,MC back,same,
-"one oriented and D",UB bad,M2,arrow back,same,ideal setup: ULUR is in UL or UR (AUF to it); tip of arrow opposite
-"one oriented and D",UF bad,M2,arrow front,same,ideal setup: ULUR is in UL or UR (AUF to it); tip of arrow opposite (written in parentheses with a ? on page)
+"one oriented and D",UB bad,M2,arrow back,?,ideal setup: ULUR is in UL or UR (AUF to it); tip of arrow opposite
+"one oriented and D",UF bad,M2,arrow front,?,ideal setup: ULUR is in UL or UR (AUF to it); tip of arrow opposite (written in parentheses with a ? on page)
 opposite top,put ULUR edges in M slice,M' (U) M' (U) M,MC front,U2,bad edge into M slice for (U)
 "one misoriented and D",ULUR in DF: put bad edge in UF,M' U2 M' (U) M',MC back,?,ULUR in UL/UR
 "one misoriented and D",ULUR in DB: put bad edge in UB,M' U2 M (U) M',MC back,?,ULUR in UL/UR

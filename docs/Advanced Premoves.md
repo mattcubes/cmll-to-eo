@@ -34,6 +34,17 @@ MC premove options:
 6-flip alg for testing: 
 M' U' M' U2 M' U' M U' M' U' M'
 
+format:
+- **M2** from 
+- **U2 M2 U2** from 
+- **M2 U2 M2 U2** from
+- **M’ (M')** from 
+- **M (M’)** from 
+- **U2 M’ U2 (M')**:
+- **U2 M U2 (M')**:
+
+ makes 4/2
+- avoid becomes 
 .
 
 **cycle algs**
@@ -61,8 +72,8 @@ M' U' M' U2 M' U' M U' M' U' M'
 - **M2** from 1/1 UR/DB
 - **U2 M2 U2** from 1/1 UR/DF
 - **M2 U2 M2 U2** from 2a/0 UB/UR
-- M (M’) from 1/1 UB/DB
 - M’ (M') from 1/1 UF/DF
+- M (M’) from 1/1 UB/DB
 - For S algs: M’ (M) from 0/0
 
 2a/2 UB/UL makes 4/2
@@ -77,8 +88,8 @@ M' U' M' U2 M' U' M U' M' U' M'
 - **M2** from 1/1 UR/DF
 - **U2 M2 U2** from 1/1 UR/DB
 - **M2 U2 M2 U2** from 2a/0 UF/UR
-- M (M’) from 1/1 UB/DB
 - M’ (M') from 1/1 UF/DF 
+- M (M’) from 1/1 UB/DB
 
  2a/2 UF/UL makes 4/2
 - **M2** avoid becomes 3/1 facing F/DB
@@ -87,8 +98,8 @@ M' U' M' U2 M' U' M U' M' U' M'
 
 2o/0 UF/UB makes 0/0
 - **M2** from 0/2
-- M (M’) from 1/1 UR/DB
 - M’ (M') from 2a/0 UF/UR
+- M (M’) from 1/1 UR/DB
 
 2o/2 UL/UR makes 4/2
 - **M2** avoid becomes 2a/0 UB/UL
@@ -98,8 +109,8 @@ M' U' M' U2 M' U' M U' M' U' M'
      
 2o/0 UF/UB makes 0/0
 - **M2** from 0/2
-- M (M’) from 1/1 UL/DB
 - M’ (M') from 2a/0 UF/UL
+- M (M’) from 1/1 UL/DB
 
 2o/2 UL/UR makes 4/2
 - **M2** avoid becomes 2a/0 UB/UR

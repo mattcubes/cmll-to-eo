@@ -1,38 +1,64 @@
 # Advanced Premoves
 
 The idea is to do an M move before the CMLL to setup into 0/0 (the best EO), or avoid 4/2 (the worst EO)
-- Premoves only work for CMLL algs that flip pieces
+- Premoves will help always avoid a 6-flip and increase the chances of getting 0/0.
+- Premoves only work for CMLL algs that are not pure.
+- M moves only influence the middle 4 edges. Premoves need U2 twice so that the CMLL doesn't change.
 
-M moves only influence the middle 4 edges
+regular premove options:
+--
+- after the CMLL is executed, want to force 0/0 or avoid 4/2.
 
-premove options that are viable:
+**M2**: before the alg: swaps all M edges diagonally 
 
-**M2**: swaps all M edges diagonally before the alg
-**U2 M2 U2**: swaps all M edges top to bottom before the alg
+**U2 M2 U2**: before the alg: swaps all M edges top to bottom 
 
-maybe?
-**M2 U2 M2 U2**: swaps all M edges back to front before the alg
+**M2 U2 M2 U2**: before the alg: swaps all M edges back to front 
 
-idk:
-M’ (M): hard to see since it changes for every case
-M (M’) hard to see since it changes for every case
-U2 M’ U2 : even worse
-U2 M U2 : even worse
+MC premove options:
+--
+- the parathenses indicates fixing the M slice after the CMLL is executed with the premove.
+- on cycle algorithms these can avoid 4/2.
+- to force 0/0, after the premove and CMLL is executed there needs to be a 2o/2 UF/UB. the M slice fix will turn this into 0/0.
+
+**M’ (M')**: before the alg: every M edge flips, cycles clockwise around the cube
+
+**M (M’)**: before the alg: every M edge flips, cycles counterclockwise around the cube
+
+**U2 M’ U2 (M')**: before the alg: every M edge flips, DF->UB->UF->DB
+
+**U2 M U2 (M')**: before the alg: every M edge flips, UF->UB->DF->DB
 
 
-on flip algorithms, premoves will help always avoid a 6-flip and increase the chance of getting 0/0
-
-
-6-flip alg: 
-M U’ M U2 M U’ M’ U’ M U’ M
+6-flip alg for testing: 
+M' U' M' U2 M' U' M U' M' U' M'
 
 .
+
+**cycle algs**
+--
+7/42 CMLL (16.6%)
+
+**L diag**
+
+**H columns  &**
+
+**S left bar  &**
+
+**As right bar**
+
+**As columns  (**
+
+**O adj (**
+
+**O diag (pure swap)**
 
 **3-cycle flip algs**
+--
 11/42 CMLL (26.2%)
 
-.
-**Pi right bar  ! , L inverse !, S checker ~ , S fwd slash  ~**	
+
+**Pi right bar**  ! , **L inverse** !, **S checker** ~ , **S fwd slash** ~
 
 2a/0 UF/UR makes 0/0
 - **M2** from 1/1 UR/DB
@@ -43,8 +69,8 @@ M U’ M U2 M U’ M’ U’ M U’ M
 - For S algs: M’ (M) from 0/0
 
 2a/2 UB/UL makes 4/2
-- M2 avoid becomes 3/1 facing F/DF
-- For S algs: M2 avoid becomes 3/1 facing R/DF
+- **M2** avoid becomes 3/1 facing F/DF
+- For S algs: **M2** avoid becomes 3/1 facing R/DF
 
 .
 
@@ -58,8 +84,7 @@ M U’ M U2 M U’ M’ U’ M U’ M
 - M’ (M') from 1/1 UF/DF 
 
  2a/2 UF/UL makes 4/2
-- M2 avoid becomes 3/1 facing F/DB
-.
+- **M2** avoid becomes 3/1 facing F/DB
 
 **U rows   “   , U back row  “ , T left bar  “**
 
@@ -69,7 +94,7 @@ M U’ M U2 M U’ M’ U’ M U’ M
 - M’ (M') from 2a/0 UF/UR
 
 2o/2 UL/UR makes 4/2
-- M2 avoid becomes 2a/0 UB/UL
+- **M2** avoid becomes 2a/0 UB/UL
 
 .
 **T right bar**  *”
@@ -80,7 +105,7 @@ M U’ M U2 M U’ M’ U’ M U’ M
 - M’ (M') from 2a/0 UF/UL
 
 2o/2 UL/UR makes 4/2
-- M2 avoid becomes 2a/0 UB/UR
+- **M2** avoid becomes 2a/0 UB/UR
 .
 
 **As checker {, As bwd slash {**	
@@ -92,12 +117,14 @@ M U’ M U2 M U’ M’ U’ M U’ M
 - M’ (M') from 0/0
 
 2o/2 UB/UL makes 4/2
-- M2 avoid becomes 3/1 facing R/DF
+- **M2** avoid becomes 3/1 facing R/DF
 
 .
 
 **flip algs**
+--
 9/42 CMLL (21.4%)
+
 
 .
 **H column (flips 4 edges)**
@@ -110,7 +137,7 @@ M U’ M U2 M U’ M’ U’ M U’ M
 - M’ (M') from
 
 0/2 makes 4/2
-- M2 avoid becomes 2o/0 UF/UB
+- **M2** avoid becomes 2o/0 UF/UB
 
 .
 
@@ -133,6 +160,7 @@ M U’ M U2 M U’ M’ U’ M U’ M
 
 
 **D-algs** 
+--
 7/42 CMLL (16.6%)
 
 **H row  #**

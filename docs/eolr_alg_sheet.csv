@@ -1,0 +1,129 @@
+﻿* means preferred between two very similar cases/algorithms,,,,,
+,,,,,
+1/1f DF bad DB good,ULUR edge flipped on top - always AUF to UB,,,,
+Case Name,Case,Algorithm,End State,End Corners,Notes
+fun stack,UBf/DBs,M' U M U M' U M,arrow front,U',
+opposite,UBf/UFs,M' U M U2 M' U2 M U M,MC front,U2,makes adjacent arrow
+flipped diagonal,UBf/DFf,M' U' M U' M' U M',arrow back,U',diff from mirrored 1/1b
+mixed adjacent,UBf/URs,M U' M U' M' U' M',arrow back,U,
+mixed adjacent,UBf/ULs,M U M U M' U M',arrow back,U',
+oriented adjacent,UFs/URs,M' U M U M,MC front,U2,bad edge in UB
+oriented adjacent,UFs/ULs,M' U' M U' M,MC front,U2,bad edge in UB
+great stack,UFs/DFf (in UR),M U M' U2 M,MC front,U',
+great stack,UFs/DFf (in UL),M U' M' U2 M,MC front,U,
+oriented diagonal,UFs/DBs (in UR),M U M' U M' U2 M U' M,MC front,U',makes adjacent arrow
+oriented diagonal,UFs/DBs (in UL),M U' M' U' M' U2 M U M,MC front,U,makes adjacent arrow
+bottom,DFf/DBs,M U' M' U2 M' U2 M' U M',MC back,same,put bad edge in UB; diff from mirrored 1/1b
+oriented opposite,bad edge UR,M U' M' U2 M' U M',arrow front,U2,diff from mirrored 1/1b
+oriented opposite *,bad edge UL,M U M' U2 M' U' M',arrow front,U2,diff from mirrored 1/1b
+oriented side,URs/DBs,M U M U M,MC front,U2,bad edge in UB
+oriented side,ULs/DBs,M U' M U' M,MC front,U2,bad edge in UB
+mis-oriented side,URs/DFf,M' U' M U' M' U' M',arrow back,U,bad edge in UB
+mis-oriented side,ULs/DFf,M' U M U M' U M',arrow back,U',bad edge in UB
+,,,,,
+1/1b DF good DB bad,ULUR edge flipped on top - always AUF to UF,,,,
+Case Name,Case,Algorithm,End State,,Notes
+fun stack,UFf/DFs,M U M' U M U M',arrow back,U',
+opposite,UFf/UBs,M U M' U2 M U2 M' U M',MC back,U2,makes adjacent arrow
+flipped diagonal,UFf/DBf,M' U M' U M U' M,arrow front,U,
+mixed adjacent,UFf/ULs,M' U' M' U' M U' M,arrow front,U,
+mixed adjacent,UFf/URs,M' U M' U M U M,arrow front,U',
+oriented adjacent,UBs/ULs,M U M' U M',MC back,U2,bad edge in UF
+oriented adjacent,UBs/URs,M U' M' U' M',MC back,U2,bad edge in UF
+great stack,UBs/DBf (in UL),M' U M U2 M',MC back,U',
+great stack,UBs/DBf (in UR),M' U' M U2 M',MC back,U,
+oriented diagonal,UBs/DFs (in UL),M' U M U M U2 M' U' M',MC back,U',makes adjacent arrow
+oriented diagonal,UBs/DFs (in UR),M' U' M U' M U2 M' U M',MC back,U,makes adjacent arrow
+bottom,DFs/DBf,M' U M' U2 M U2 M' U M',MC back,U2,put bad edge in UF; makes adjacent arrow
+oriented opposite,bad edge UL,M' U' M' U2 M U' M',arrow back,same,
+oriented opposite *,bad edge UR,M' U M' U2 M U M',arrow back,same,
+oriented side,ULs/DFs,M' U M' U M',MC back,U2,bad edge in UF
+oriented side,URs/DFs,M' U' M' U' M',MC back,U2,bad edge in UF
+mis-oriented side,ULs/DBf,M U' M' U' M U' M,arrow front,U,bad edge in UF
+mis-oriented side,URs/DBf,M U M' U M U M,arrow front,U',bad edge in UF
+,,,,,
+2a/2,put bad edges UL/UB,,,,
+Case Name,Case,Algorithm,End State,,Notes
+both misoriented,UB,M2,MC front,same,
+both misoriented,UF,M2,MC back,same,
+"one oriented on U, other D",UB bad,M2,arrow back,same,ideal setup: ULUR is in UL or UR (AUF to it); tip of arrow opposite
+"one oriented on U, other D",UF bad,M2,arrow front,same,ideal setup: ULUR is in UL or UR (AUF to it); tip of arrow opposite (written in parentheses with a ? on page)
+opposite top,put ULUR edges in M slice,M' (U) M' (U) M,MC front,U2,bad edge into M slice for (U)
+"one misoriented on U, other D",ULUR in DF: put bad edge in UF,M' U2 M' (U) M',MC back,?,ULUR in UL/UR
+"one misoriented on U, other D",ULUR in DB: put bad edge in UB,M' U2 M (U) M',MC back,?,ULUR in UL/UR
+bottom,DF/DB,M' U M' U M' U M',arrow back,U',AUF: put bad edges in UB and UL; (U bad edge in UL/UR); heart drawn next to alg
+mixed adjacent,front swap,see notes,arrow front,?,swap U good edge with D bad edge; AUF so tip of arrow is in back
+mixed adjacent,back swap,see notes,arrow back,?,swap U good edge with D bad edge; AUF so tip of arrow is in front
+oriented adjacent,UF/UR,M' U M' U2 M' U2 M U M,MC front,U2,"AUF: put bad edges in UL/UB, makes adjacent arrow"
+,,,,,
+2a/0,put bad edges UL/UB,,,,
+Case Name,Case,Algorithm,End State,,Notes
+bottom,DF/DB,M' U M' U2 M' U' M',arrow back,U2,
+mixed adjacent,UFs/ULf,U M' U' M' U2 M,MC front,U2,leading U is setup
+mixed adjacent,URs/UBf,M' U M' U2 M,MC front,U',
+flipped adjacent,ULf/UBf,M' U M' U' M U M' U M,MC front,U2,'bottom arrow' written under alg; faint extra M' after alg; end state looks written over (front/back unclear)
+oriented adjacent,UFs/URs,M' U M' U M' U2 M U' M,MC front,U',
+"opposite (one flipped, one solved)",UL bad,M' U M U M' U2 M U' M,MC front,U',put flipped ULUR in UB; adj. arrow marked under alg
+"opposite (one flipped, one solved)",UR bad,M' U' M U' M' U2 M U M,MC front,U,put flipped ULUR in UB; adj. arrow marked under alg
+one oriented and D,UL or URs,M2 U,MC back,U,"do U2 first! (bad edges RF); M2U becomes 1/1b oriented adj.; DF goes to UR after M2U, DB goes to UL"
+one oriented and D,UB or UFs,M2 U,MC back,U,"do U2 first! (bad edges RF); M2U becomes 1/1b oriented side; DF goes to UR after M2U, DB goes to UL"
+one misoriented and D,DF,M' (U) M U2 M' [U] M',arrow back,U2,"stack a good edge over D and misoriented in UL/UR, [] do the opposite U move"
+one misoriented and D,DB,M (U) M' U2 M [U] M,arrow front,U2,"stack a good edge over D and misoriented in UL/UR, [] do the opposite U move"
+,,,,,
+2o/2,put bad edges UL/UR,,,,
+Case Name,Case,Algorithm,End State,,Notes
+bottom (best),DF/DB,M' U2 M' U2 M',MC back,same,best case; arrow on page links this to the 'if UFf/UBf' note below
+misoriented opposite,ULf/URf,M2 U M' U2 M' U2 M,MC front,U,"(4/0 UF/UB?) written above alg; if UFf/UBf, can turn into bottom 2o/2 with M2U"
+oriented opposite,UF/UB,M' U M' U2 M' U M' U2 M' U M,arrow front,U',sexy asf
+mixed adjacent,UFs/ULf,M U2 M' U2 M' U M',arrow back,U,"if UBs: M'U2M'U2M(U)M' (same U as before), arrow back"
+mixed adjacent,UFs/URf,M U2 M' U2 M' U' M',arrow back,U',"if UBs: M'U2M'U2M(U)M' (same U as before), arrow back"
+one oriented and D,UB,M2 (U),arrow back,U,becomes 4/0 DF/UL or UR
+one oriented and D,UF,M2 (U),arrow back,U,becomes 4/0 DB/UL or UR
+one misoriented and D,DF,M' U2 M (U) M' U2 M' (U) M,MC front,U2,"(U): URf do U twice, ULf do U' twice; makes adjacent arrow"
+one misoriented and D,DB,M' U2 M' (U) M' U2 M' (U) M,MC front,U2,"(U): URf do U twice, ULf do U' twice; makes adjacent arrow"
+,,,,,
+2o/0,put bad edges in UF/UB,,,,
+Case Name,Case,Algorithm,End State,,Notes
+best,DFs/URs,M' U M U' M,MC front,same,UFs or UBs: AUF to ULs; URs: that alg
+best,DFs/ULs,M' U' M U M,MC front,same,star mark after alg; UFs or UBs: AUF to ULs; URs: that alg
+best,DBs/ULs,M U M' U' M',MC back,same,star mark after alg; UFs or UBs: AUF to ULs; URs: that alg
+best,DBs/URs,M U' M' U M',MC back,same,UFs or UBs: AUF to ULs; URs: that alg
+opposite misoriented,UFf/UBf,M' U M U' M' U M',arrow back,U,"star mark after alg; ULf, URf: AUF with U"
+stack,UFf/DFs,M U' M' U M U M',arrow back,U,"star mark after alg; ULf, UBf, URf: AUF to UFf"
+stack,UBf/DBs,M' U M U' M' U M',arrow front,U,"star mark after alg; ULf, UFf, URf: AUF to UBf (ditto marks on page)"
+adjacent,UBf/ULs,M U' M' U M U M,arrow front,U,"ULf, URf: AUF to UFf; UBf: that alg"
+adjacent,UFf/URs,M' U' M U M' U M',arrow back,U,"star mark after alg; ULf, URf: AUF to UFf; UBf: that alg"
+adjacent,UFf/Uls,M' U M U' M' U' M',arrow back,U',
+adjacent,UBf/URs,M U M' U' M U' M,arrow front,U',
+bottom,DF/DB,M' U2 M' U M U M' U' M',MC back,U',star mark after alg; 'DB/ULs' written under alg
+,,,,,
+0/2,,,,,
+Case Name,Case,Algorithm,End State,,Notes
+adjacent,UF/UL,M' U M' U' M',MC back,same,AUF to put ULUR edge in UF
+adjacent,UF/UR,M' U' M' U M',MC back,same,AUF to put ULUR edge in UF
+bottom,DF/DB,M U M U' M' U M',arrow back,U,AUF to put LR sticker corners facing LR (easy lookahead)
+good,UL/DF,M' U' M' U M U M,arrow front,U,AUF: put ULUR in UL or UR
+good,UR/DF,M' U M' U' M U' M,arrow front,U',AUF: put ULUR in UL or UR
+good,UL/DB,M U M U' M' U' M',arrow back,U',AUF: put ULUR in UL or UR
+good,UR/DB,M U' M U M' U M',arrow back,U,AUF: put ULUR in UL or UR
+opposite,UL/UR,M' U M U M' U2 M' U' M',MC back,U',AUF: put ULUR in UL/UR
+,,,,,
+"""4/0""",,,,,
+Case Name,Case,Algorithm,End State,,Notes
+best,UF/UB,M' U2 M' U2 M,MC front,same,star mark after alg
+good *,DB/UL,M' U2 M' U2 M' U M',good arrow back,U,star mark after alg; UF or UB: AUF to UL (fastest); if UR do that alg
+good,DB/UR,M' U2 M' U2 M' U' M',good arrow back,U',UF or UB: AUF to UL (fastest); if UR do that alg
+good,DF/UL,M' U2 M U2 M' U M',good arrow back,U,star mark after alg; UF or UB: AUF to UL (fastest); if UR do that alg
+good,DF/UR,M' U2 M U2 M' U' M',good arrow back,U',UF or UB: AUF to UL (fastest); if UR do that alg
+adjacent,UF/UR,M' U M' U M' U M U M,MC front,same,star mark after alg; edges adj. on top: AUF to this case
+bottom,DF/DB,M' U M' U M U M U M' U M',good arrow back,U,star mark after alg
+,,,,,
+4/2 (6-flip),,,,,
+Case Name,Case,Algorithm,End State,,Notes
+db,DB/UR,M' U' M U M' U M' U2 M',MC back,U',UF or UB: AUF to UL (fastest); if UR do that alg
+db,DB/UL,M' U M U M' U M' U2 M',MC back,U,star mark after alg; UF or UB: AUF to UL (fastest); if UR do that alg; 1/1b oriented side
+df,DF/UL,M' U' M U2 M' U M' U M',MC back,U',star mark after alg
+df,DF/UR,M' U M U2 M' U' M' U' M',MC back,U,
+opposite,UF/UB,M' U M' U2 M' U M U M' U M',good arrow back,U2,star mark after alg; UL/UR: AUF with U; 1/1f mis-oriented side ULs
+adjacent,UF/UR,M' U M U2 M' U M' U M',MC back,U,star mark after alg; edges adj. on top: AUF to this case; 1/1b oriented side ULs
+bottom,DF/DB,M' U' M' U2 M U M U M' U M',arrow back,same,1/1f mixed adj. ULs

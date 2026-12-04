@@ -226,7 +226,7 @@ For fast lookahead:
 
 ### H column
 
-UF <-*-> UR, UB <-*-> UL
+UF <-**-> UR, UB <-*-> UL
 
 - 1 ↔ 3
 - 2a UF/UR ↔ 2a UB/UL

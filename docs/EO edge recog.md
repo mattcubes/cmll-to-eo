@@ -1,4 +1,4 @@
-# EO edge recognition from CMLL notes
+# EO edge recog from CMLL
 
 When finishing second block, always find and track the position of UL and UR.
 

@@ -7,7 +7,8 @@ The idea is to do an M move before the CMLL to setup into 0/0 (the best EO), or 
 
 regular premove options:
 --
-- after the CMLL is executed, want to force 0/0 or avoid 4/2.
+- after the CMLL is executed, want to setup 0/0 or avoid 4/2.
+- these premoves don't do anything on cycle algorithms.
 
 **M2**: before the alg: swaps all M edges diagonally 
 
@@ -18,8 +19,8 @@ regular premove options:
 MC premove options:
 --
 - the parathenses indicates fixing the M slice after the CMLL is executed with the premove.
-- on cycle algorithms these can avoid 4/2.
-- to force 0/0, after the premove and CMLL is executed there needs to be a 2o/2 UF/UB. the M slice fix will turn this into 0/0.
+- on cycle algorithms these can setup 0/0 and avoid 4/2.
+- to force 0/0, after the premove and CMLL is executed there needs to be a 2o/2 UF/UB. An M slice fix will turn this into 0/0.
 
 **M’ (M')**: before the alg: every M edge flips, cycles clockwise around the cube
 
